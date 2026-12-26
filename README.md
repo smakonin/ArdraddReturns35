@@ -2,7 +2,7 @@
 
 A faithful browser restoration of Stephen Makonin's 1991 QuickBASIC RPG, originally titled *Quikk Quest 1 (QQ1): Ardradd Returns*. Created for his Grade 11 English final project, the game returns thirty-five years later using Godot 4.8.
 
-[Play the game](https://smakonin.github.io/ArdraddReturns35/play.html) · [History](https://smakonin.github.io/ArdraddReturns35/history.html) · [Original manual](https://smakonin.github.io/ArdraddReturns35/manual.html)
+[Play the game](https://makonin.com/ArdraddReturns35/play.html) · [History](https://makonin.com/ArdraddReturns35/history.html) · [Original manual](https://makonin.com/ArdraddReturns35/manual.html)
 
 The original DOS game, source code and release are preserved separately at [smakonin/ArdraddReturns](https://github.com/smakonin/ArdraddReturns). The restoration uses the source at `1f10b94c847ceadc5eba8f30f2edb7e20bae402e`.
 
