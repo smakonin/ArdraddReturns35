@@ -1,0 +1,10 @@
+# Local original archive, development build, and private notes
+OG/
+game/.godot/
+web/
+*.zip
+PROJECT_NOTES.md
+RELEASE_README.md
+.DS_Store
+__pycache__/
+*.pyc
